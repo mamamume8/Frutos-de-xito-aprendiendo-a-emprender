@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutos de Éxito: Aprendiendo a Emprender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Chewy&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4CAF50;
+            --secondary-color: #FF9800;
+            --bg-color: #FFFDE7;
+            --text-color: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #8BC34A);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Chewy', cursive;
+            font-size: 4rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+
+        .event-info {
+            background-color: white;
+            max-width: 800px;
+            margin: -30px auto 40px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 10;
+        }
+
+        .event-info div {
+            margin: 10px;
+        }
+
+        .event-info h3 {
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            font-family: 'Chewy', cursive;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 5px solid var(--secondary-color);
+            background-color: #e0e0e0;
+        }
+
+        .card h2 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin: 15px 0 5px 0;
+            padding: 0 10px;
+        }
+
+        .card .brand {
+            font-weight: 700;
+            color: #777;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .price-tag {
+            background-color: var(--secondary-color);
+            color: white;
+            font-size: 1.3rem;
+            font-weight: bold;
+            padding: 10px 25px;
+            border-radius: 25px;
+            display: inline-block;
+            margin: 0 auto 15px auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            text-decoration: none;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            cursor: pointer;
+        }
+
+        .price-tag:hover {
+            background-color: #e68a00;
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 3rem;
+            }
+            .event-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Frutos de Éxito</h1>
+        <p>Aprendiendo a Emprender</p>
+    </header>
+
+    <div class="event-info">
+        <div>
+            <h3>📍 Lugar</h3>
+            <p>U. E. "Rosa Olga Villacrés Lozano"</p>
+        </div>
+        <div>
+            <h3>📅 Fecha</h3>
+            <p>05 de mayo del 2026</p>
+        </div>
+        <div>
+            <h3>⏰ Hora</h3>
+            <p>9 a.m. - 12 p.m.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">¡Conoce Nuestros Productos y Haz tu Pedido!</h2>
+        
+        <div class="grid">
+            <!-- Producto 1 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Frutas Enchiladas">
+                <h2>Frutas Enchiladas</h2>
+                <p class="brand">"Enchiladitas"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $1.50</a>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Malteadas de frutas">
+                <h2>Malteadas de Frutas</h2>
+                <p class="brand">"Malteadas Frutales"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $2.00</a>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Brochetas de frutas">
+                <h2>Brochetas / Manzanas</h2>
+                <p class="brand">"Caramel Boom"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $1.25</a>
+            </div>
+
+            <!-- Producto 4 (CORREGIDA LA IMAGEN DEL HELADO - PEXELS) -->
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Helado de Coco">
+                <h2>Helado de Coco</h2>
+                <p class="brand">"Helados de Coco"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $1.50</a>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pankekes de frutas">
+                <h2>Pankekes de Frutas</h2>
+                <p class="brand">"Pankekes de amor"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $2.50</a>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cheesecake">
+                <h2>Cheesecake</h2>
+                <p class="brand">"Cakefruit"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $2.00</a>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mix de frutas">
+                <h2>Mix de Frutas</h2>
+                <p class="brand">"Fruits Heaven"</p>
+                <a href="https://forms.gle/Usa4sG5xWVb5Uqry6" target="_blank" class="price-tag">🛒 $1.75</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Proyecto Interdisciplinar - Primero Bachillerato Técnico Gestión Contable y Administración Financiera</p>
+        <p>¡Aprendo hoy, emprendo mis sueños y construyo mi futuro!</p>
+    </footer>
+
+</body>
+</html>
